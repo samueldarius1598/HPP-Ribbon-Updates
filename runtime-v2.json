@@ -1,43 +1,43 @@
 {
   "appId": "smartsCCHPPMaster",
-  "version": "3.6.79",
-  "downloadUrl": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.79/smartsCCHPPMaster.xlam",
-  "releaseNotes": "Version Info dapat menawarkan pemasangan Pusat Pembaruan saat runtime belum tersedia; unduhan mencoba jalur GitHub lalu server kantor dengan batas waktu total. Manifest bertanda tangan dan pemeriksaan ukuran serta SHA-256 tetap wajib; Authenticode mengikuti pin penerbit yang dikonfigurasi.",
+  "version": "3.6.80",
+  "downloadUrl": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.80/smartsCCHPPMaster.xlam",
+  "releaseNotes": "Recipe F&B Analyst kini menerima snapshot resep server untuk tab resep yang lebarnya lebih dari 20 kolom; sebelumnya jatuh ke GAS dan bisa gagal/timeout.",
   "forceUpdate": false,
-  "runtimeWorkerVersion": "0.1.83",
+  "runtimeWorkerVersion": "0.1.84",
   "runtimeWorkerPlatform": "win-x64",
-  "runtimeWorkerUrl": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.79/smartcc-hpp-worker-v0.1.83-win-x64.zip",
-  "runtimeWorkerSha256": "EFB748A22C43EC86B6D0C193B52B2626007F11BD9244E302B73CEC5E1448C79D",
+  "runtimeWorkerUrl": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.80/smartcc-hpp-worker-v0.1.84-win-x64.zip",
+  "runtimeWorkerSha256": "42F13BFC5BF9EF6955E27A785A8CD377100ABA92DFA114B9941F891DAAE932A8",
   "componentSchemaVersion": 1,
   "minUpdaterProtocol": 1,
   "components": [
     {
       "id": "addin",
-      "version": "7b0c643260f35004",
-      "sha256": "7b0c643260f35004607643f55c1576255b714229f85d8b2c0053ee7c0dcfe520",
-      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.79/addin-7b0c643260f35004607643f55c1576255b714229f85d8b2c0053ee7c0dcfe520.zip",
-      "downloadBytes": 4948706,
-      "installedBytes": 4958882,
+      "version": "12f7a12cdae88391",
+      "sha256": "12f7a12cdae88391966d8f43d99a6c256433de91d020092ecd232b2282dff357",
+      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.80/addin-12f7a12cdae88391966d8f43d99a6c256433de91d020092ecd232b2282dff357.zip",
+      "downloadBytes": 4948465,
+      "installedBytes": 4958798,
       "files": [
         {
           "path": "smartsCCHPPMaster.xlam",
-          "bytes": 4958882,
-          "sha256": "a17bdc562eff615320c82af180324d5c1e1b970b68ab20cdda1fc8bcdda852cf"
+          "bytes": 4958798,
+          "sha256": "28f56e86355569266ab14dbb9221bf324336423afc2b4b8117de2069227934f6"
         }
       ]
     },
     {
       "id": "engine",
-      "version": "0e65ae071ac04640",
-      "sha256": "0e65ae071ac04640775d7a73bfa077d2b9382d1c1502158eb541e314661bf920",
-      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.79/engine-0e65ae071ac04640775d7a73bfa077d2b9382d1c1502158eb541e314661bf920.zip",
-      "downloadBytes": 35548695,
-      "installedBytes": 86211434,
+      "version": "48484ce9179ca468",
+      "sha256": "48484ce9179ca4681b8c53f298c254ea45dae01249ba8c9063fb71e3072133da",
+      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.80/engine-48484ce9179ca4681b8c53f298c254ea45dae01249ba8c9063fb71e3072133da.zip",
+      "downloadBytes": 35552349,
+      "installedBytes": 86219626,
       "files": [
         {
           "path": "smartcc-hpp-worker.exe",
-          "bytes": 86211434,
-          "sha256": "ed434077925845a80c09843be9439182152991e7e46815cab71828e4ec5bf47d"
+          "bytes": 86219626,
+          "sha256": "8da5d3f4a72f4cfb91076d68da0fcde4d95ca241079cb655e8c1ac528b2b1e34"
         }
       ]
     },
@@ -45,7 +45,7 @@
       "id": "ui-host",
       "version": "3e7fe2452cc7fbdc",
       "sha256": "3e7fe2452cc7fbdcc51ce9ee9065ad0448a033246973231d5757c5a7fef90d93",
-      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.79/ui-host-3e7fe2452cc7fbdcc51ce9ee9065ad0448a033246973231d5757c5a7fef90d93.zip",
+      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.80/ui-host-3e7fe2452cc7fbdcc51ce9ee9065ad0448a033246973231d5757c5a7fef90d93.zip",
       "downloadBytes": 71338488,
       "installedBytes": 171089887,
       "files": [
@@ -2445,7 +2445,7 @@
       "id": "web-assets",
       "version": "b6a2ce0151b7d616",
       "sha256": "b6a2ce0151b7d616ee66eb5f8f43714bb8d5f2ca6ee0d79cb30c3db5682f537c",
-      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.79/web-assets-b6a2ce0151b7d616ee66eb5f8f43714bb8d5f2ca6ee0d79cb30c3db5682f537c.zip",
+      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.80/web-assets-b6a2ce0151b7d616ee66eb5f8f43714bb8d5f2ca6ee0d79cb30c3db5682f537c.zip",
       "downloadBytes": 1370339,
       "installedBytes": 6617502,
       "files": [
@@ -2510,7 +2510,7 @@
       "id": "media-assets",
       "version": "5ec64f806b751c30",
       "sha256": "5ec64f806b751c3019cb22709e6b3364f0a5a489ce7bd651fd5bf724e335fd4a",
-      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.79/media-assets-5ec64f806b751c3019cb22709e6b3364f0a5a489ce7bd651fd5bf724e335fd4a.zip",
+      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.80/media-assets-5ec64f806b751c3019cb22709e6b3364f0a5a489ce7bd651fd5bf724e335fd4a.zip",
       "downloadBytes": 20199349,
       "installedBytes": 79594129,
       "files": [
@@ -2544,15 +2544,15 @@
   ],
   "channel": "production",
   "nativeManifestProtocol": 2,
-  "addinBuildId": "release-3.6.79-tu55",
+  "addinBuildId": "release-3.6.80-sub58-7",
   "updater": {
     "version": "0.1.28",
-    "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.79/SmartCC-Updater-v0.1.28.msi",
+    "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.80/SmartCC-Updater-v0.1.28.msi",
     "bytes": 53075968,
     "sha256": "95dd903390039a824133f92182c244ae1971b7409380ce6240c6982803d48a0a",
     "exeSha256": "861881544869bf8b94dd71a4a674e68ede4ad2d6d3657fdd6a6fa44d99c4b953",
     "fallbackUrl": "https://ccsmartstools.hwgroup.id/admin/monitor/api/runtime-installers/v1/95dd903390039a824133f92182c244ae1971b7409380ce6240c6982803d48a0a.msi"
   },
-  "issuedAt": "2026-11-29T13:29:58.993566+00:00",
-  "expiresAt": "2027-11-29T13:29:58.993566+00:00"
+  "issuedAt": "2026-11-30T19:41:29.831092+00:00",
+  "expiresAt": "2027-11-30T19:41:29.831092+00:00"
 }
