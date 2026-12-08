@@ -1,53 +1,53 @@
 {
   "appId": "smartsCCHPPMaster",
-  "version": "3.6.81",
-  "downloadUrl": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.81/smartsCCHPPMaster.xlam",
-  "releaseNotes": "Recipe F&B Analyst lebih tahan saat GAS lambat: pemeriksaan diulang otomatis, dan bila GAS tetap tidak menjawab dipakai snapshot resep server yang terverifikasi dalam 2 jam terakhir.",
+  "version": "3.6.82",
+  "downloadUrl": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.82/smartsCCHPPMaster.xlam",
+  "releaseNotes": "Upload Item Journal melalui Ribbon dimatikan sementara dan menampilkan informasi layanan.",
   "forceUpdate": false,
-  "runtimeWorkerVersion": "0.1.85",
+  "runtimeWorkerVersion": "0.1.86",
   "runtimeWorkerPlatform": "win-x64",
-  "runtimeWorkerUrl": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.81/smartcc-hpp-worker-v0.1.85-win-x64.zip",
-  "runtimeWorkerSha256": "7F634EA2C98575EDA0812AB193521FC5B3276DFDC2DDCDD2696ABFE095F3684D",
+  "runtimeWorkerUrl": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.82/smartcc-hpp-worker-v0.1.86-win-x64.zip",
+  "runtimeWorkerSha256": "26CD82C81E250A09EEAA6930A8D2177B0BEF1DBCF90F50FA6D0F0C201C6E72DC",
   "componentSchemaVersion": 1,
   "minUpdaterProtocol": 1,
   "components": [
     {
       "id": "addin",
-      "version": "0c0d38d2610f0042",
-      "sha256": "0c0d38d2610f004231cc90f0efae4f0c278a0b6ef14974bca137d97bb787b7e7",
-      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.81/addin-0c0d38d2610f004231cc90f0efae4f0c278a0b6ef14974bca137d97bb787b7e7.zip",
-      "downloadBytes": 4948797,
-      "installedBytes": 4958496,
+      "version": "cba86d902b29fe8d",
+      "sha256": "cba86d902b29fe8df6fe4ca300c2b7de576ffc2d6c92b877d511e5a657b98dad",
+      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.82/addin-cba86d902b29fe8df6fe4ca300c2b7de576ffc2d6c92b877d511e5a657b98dad.zip",
+      "downloadBytes": 4953825,
+      "installedBytes": 4963620,
       "files": [
         {
           "path": "smartsCCHPPMaster.xlam",
-          "bytes": 4958496,
-          "sha256": "f86be72f0d60b67a8a8af3543c45c6c95e9b0be2cf1880c57122599337d3ef7e"
+          "bytes": 4963620,
+          "sha256": "9f826f1bf20c44f580e5b278ed0fa30ca8a7367e9b1947ee5c85c6e46295fb9f"
         }
       ]
     },
     {
       "id": "engine",
-      "version": "c52d874cc879990f",
-      "sha256": "c52d874cc879990fcef69273a3bf910e16cafcba4004aa4fb6a5f7265252d7dd",
-      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.81/engine-c52d874cc879990fcef69273a3bf910e16cafcba4004aa4fb6a5f7265252d7dd.zip",
-      "downloadBytes": 35565028,
+      "version": "44c571df325656fa",
+      "sha256": "44c571df325656fa594f24fe30fb64b079ba778bb3fa1a5e25e3b4ea34cb8707",
+      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.82/engine-44c571df325656fa594f24fe30fb64b079ba778bb3fa1a5e25e3b4ea34cb8707.zip",
+      "downloadBytes": 35565057,
       "installedBytes": 86248298,
       "files": [
         {
           "path": "smartcc-hpp-worker.exe",
           "bytes": 86248298,
-          "sha256": "fefaf02288b0bbd24f8bc458139f213a7eb7fbeb708b77b7cefd7a949679945e"
+          "sha256": "99df319ed9955425f1634d3ea7681c2cdc38567fe3c0ce1673576f8804f4849f"
         }
       ]
     },
     {
       "id": "ui-host",
-      "version": "3e7fe2452cc7fbdc",
-      "sha256": "3e7fe2452cc7fbdcc51ce9ee9065ad0448a033246973231d5757c5a7fef90d93",
-      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.81/ui-host-3e7fe2452cc7fbdcc51ce9ee9065ad0448a033246973231d5757c5a7fef90d93.zip",
-      "downloadBytes": 71338488,
-      "installedBytes": 171089887,
+      "version": "b69e7a1a66d4fefd",
+      "sha256": "b69e7a1a66d4fefdf46a502b6f94ee31d795d4b042d42cba14b2eb6eaff88a11",
+      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.82/ui-host-b69e7a1a66d4fefdf46a502b6f94ee31d795d4b042d42cba14b2eb6eaff88a11.zip",
+      "downloadBytes": 71340031,
+      "installedBytes": 171093983,
       "files": [
         {
           "path": "Accessibility.dll",
@@ -2156,8 +2156,8 @@
         },
         {
           "path": "smartcc-hpp-worker-ui.dll",
-          "bytes": 507904,
-          "sha256": "d4f5927ed0f45bee4cec329988cc4ce3da2fded341c7b21e8834c191ad6cc7e4"
+          "bytes": 512000,
+          "sha256": "950c80aa764aa3fb3bd9d1bd2e16b4ca4680e1f07dd85a08bbad89d3e3aee711"
         },
         {
           "path": "smartcc-hpp-worker-ui.exe",
@@ -2443,21 +2443,21 @@
     },
     {
       "id": "web-assets",
-      "version": "b6a2ce0151b7d616",
-      "sha256": "b6a2ce0151b7d616ee66eb5f8f43714bb8d5f2ca6ee0d79cb30c3db5682f537c",
-      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.81/web-assets-b6a2ce0151b7d616ee66eb5f8f43714bb8d5f2ca6ee0d79cb30c3db5682f537c.zip",
-      "downloadBytes": 1370339,
-      "installedBytes": 6617502,
+      "version": "528987a8b7e59390",
+      "sha256": "528987a8b7e59390628b5541de6e51b6d9253783141199bc2a9b30643446cb18",
+      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.82/web-assets-528987a8b7e59390628b5541de6e51b6d9253783141199bc2a9b30643446cb18.zip",
+      "downloadBytes": 1371021,
+      "installedBytes": 6620046,
       "files": [
         {
           "path": "assets/app.css",
-          "bytes": 23966,
-          "sha256": "0bdc4d231fbf8319f1cbd0aeaf745c06d3ecc7f855b6af720255d8ba0614e9a0"
+          "bytes": 25201,
+          "sha256": "826065ae7fb3781c1d420e7391265aa75185ecf5f13439ef81b12cab0e0aef9d"
         },
         {
           "path": "assets/app.js",
-          "bytes": 257679,
-          "sha256": "4cdf8434bf74d47d83cd4b380130f419ebba3bfad9737461cf0139d03365e77c"
+          "bytes": 258988,
+          "sha256": "a256f21506c3ed4d5f3231828a1ed14e8823773f78d889daa345c90130821c27"
         },
         {
           "path": "assets/holypos-HEHMNC3Z.png",
@@ -2510,7 +2510,7 @@
       "id": "media-assets",
       "version": "5ec64f806b751c30",
       "sha256": "5ec64f806b751c3019cb22709e6b3364f0a5a489ce7bd651fd5bf724e335fd4a",
-      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.81/media-assets-5ec64f806b751c3019cb22709e6b3364f0a5a489ce7bd651fd5bf724e335fd4a.zip",
+      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.82/media-assets-5ec64f806b751c3019cb22709e6b3364f0a5a489ce7bd651fd5bf724e335fd4a.zip",
       "downloadBytes": 20199349,
       "installedBytes": 79594129,
       "files": [
