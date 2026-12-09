@@ -1,43 +1,43 @@
 {
   "appId": "smartsCCHPPMaster",
-  "version": "3.6.82",
-  "downloadUrl": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.82/smartsCCHPPMaster.xlam",
-  "releaseNotes": "Upload Item Journal melalui Ribbon dimatikan sementara dan menampilkan informasi layanan.",
+  "version": "3.6.83",
+  "downloadUrl": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.83/smartsCCHPPMaster.xlam",
+  "releaseNotes": "Pengamanan upload Item Journal: cegah pengiriman mutasi ulang saat hasil belum pasti dan perketat pemeriksaan identitas dokumen. Upload melalui Ribbon tetap dimatikan.",
   "forceUpdate": false,
-  "runtimeWorkerVersion": "0.1.86",
+  "runtimeWorkerVersion": "0.1.87",
   "runtimeWorkerPlatform": "win-x64",
-  "runtimeWorkerUrl": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.82/smartcc-hpp-worker-v0.1.86-win-x64.zip",
-  "runtimeWorkerSha256": "26CD82C81E250A09EEAA6930A8D2177B0BEF1DBCF90F50FA6D0F0C201C6E72DC",
+  "runtimeWorkerUrl": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.83/smartcc-hpp-worker-v0.1.87-win-x64.zip",
+  "runtimeWorkerSha256": "18061DE4DC648E83F0B3CFDC2E813C0D5D2744AB07A174582802B9330818130F",
   "componentSchemaVersion": 1,
   "minUpdaterProtocol": 1,
   "components": [
     {
       "id": "addin",
-      "version": "cba86d902b29fe8d",
-      "sha256": "cba86d902b29fe8df6fe4ca300c2b7de576ffc2d6c92b877d511e5a657b98dad",
-      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.82/addin-cba86d902b29fe8df6fe4ca300c2b7de576ffc2d6c92b877d511e5a657b98dad.zip",
-      "downloadBytes": 4953825,
-      "installedBytes": 4963620,
+      "version": "a0d6154f73a6b331",
+      "sha256": "a0d6154f73a6b3311cf0361f686b0b583dae150da73aad7d50ec11d1dd2e7e5f",
+      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.83/addin-a0d6154f73a6b3311cf0361f686b0b583dae150da73aad7d50ec11d1dd2e7e5f.zip",
+      "downloadBytes": 4953722,
+      "installedBytes": 4963645,
       "files": [
         {
           "path": "smartsCCHPPMaster.xlam",
-          "bytes": 4963620,
-          "sha256": "9f826f1bf20c44f580e5b278ed0fa30ca8a7367e9b1947ee5c85c6e46295fb9f"
+          "bytes": 4963645,
+          "sha256": "2b48e87170725f9cde57324cccec6fdddcac2ef75a29e271bb59a523c36664a2"
         }
       ]
     },
     {
       "id": "engine",
-      "version": "44c571df325656fa",
-      "sha256": "44c571df325656fa594f24fe30fb64b079ba778bb3fa1a5e25e3b4ea34cb8707",
-      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.82/engine-44c571df325656fa594f24fe30fb64b079ba778bb3fa1a5e25e3b4ea34cb8707.zip",
-      "downloadBytes": 35565057,
-      "installedBytes": 86248298,
+      "version": "cc0ff3c9d85b6786",
+      "sha256": "cc0ff3c9d85b6786f5ed40629bc2b06c19f7653bba563ea1c819efdc76e32fbd",
+      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.83/engine-cc0ff3c9d85b6786f5ed40629bc2b06c19f7653bba563ea1c819efdc76e32fbd.zip",
+      "downloadBytes": 35710890,
+      "installedBytes": 86621034,
       "files": [
         {
           "path": "smartcc-hpp-worker.exe",
-          "bytes": 86248298,
-          "sha256": "99df319ed9955425f1634d3ea7681c2cdc38567fe3c0ce1673576f8804f4849f"
+          "bytes": 86621034,
+          "sha256": "be943f838984a368a3014c5567cb9ca9276d1fa54471635634810edf855ce5dd"
         }
       ]
     },
@@ -45,7 +45,7 @@
       "id": "ui-host",
       "version": "b69e7a1a66d4fefd",
       "sha256": "b69e7a1a66d4fefdf46a502b6f94ee31d795d4b042d42cba14b2eb6eaff88a11",
-      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.82/ui-host-b69e7a1a66d4fefdf46a502b6f94ee31d795d4b042d42cba14b2eb6eaff88a11.zip",
+      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.83/ui-host-b69e7a1a66d4fefdf46a502b6f94ee31d795d4b042d42cba14b2eb6eaff88a11.zip",
       "downloadBytes": 71340031,
       "installedBytes": 171093983,
       "files": [
@@ -2445,7 +2445,7 @@
       "id": "web-assets",
       "version": "528987a8b7e59390",
       "sha256": "528987a8b7e59390628b5541de6e51b6d9253783141199bc2a9b30643446cb18",
-      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.82/web-assets-528987a8b7e59390628b5541de6e51b6d9253783141199bc2a9b30643446cb18.zip",
+      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.83/web-assets-528987a8b7e59390628b5541de6e51b6d9253783141199bc2a9b30643446cb18.zip",
       "downloadBytes": 1371021,
       "installedBytes": 6620046,
       "files": [
@@ -2510,7 +2510,7 @@
       "id": "media-assets",
       "version": "5ec64f806b751c30",
       "sha256": "5ec64f806b751c3019cb22709e6b3364f0a5a489ce7bd651fd5bf724e335fd4a",
-      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.82/media-assets-5ec64f806b751c3019cb22709e6b3364f0a5a489ce7bd651fd5bf724e335fd4a.zip",
+      "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.83/media-assets-5ec64f806b751c3019cb22709e6b3364f0a5a489ce7bd651fd5bf724e335fd4a.zip",
       "downloadBytes": 20199349,
       "installedBytes": 79594129,
       "files": [
@@ -2544,15 +2544,15 @@
   ],
   "channel": "production",
   "nativeManifestProtocol": 2,
-  "addinBuildId": "release-3.6.82-sub25-4",
+  "addinBuildId": "release-3.6.83-sub25-4",
   "updater": {
     "version": "0.1.28",
-    "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.82/SmartCC-Updater-v0.1.28.msi",
+    "url": "https://github.com/samueldarius1598/HPP-Ribbon-Updates/releases/download/v3.6.83/SmartCC-Updater-v0.1.28.msi",
     "bytes": 53075968,
     "sha256": "95dd903390039a824133f92182c244ae1971b7409380ce6240c6982803d48a0a",
     "exeSha256": "861881544869bf8b94dd71a4a674e68ede4ad2d6d3657fdd6a6fa44d99c4b953",
     "fallbackUrl": "https://ccsmartstools.hwgroup.id/admin/monitor/api/runtime-installers/v1/95dd903390039a824133f92182c244ae1971b7409380ce6240c6982803d48a0a.msi"
   },
-  "issuedAt": "2026-12-08T22:31:17.907675+00:00",
-  "expiresAt": "2027-12-08T22:31:17.907675+00:00"
+  "issuedAt": "2026-12-09T12:31:38.308558+00:00",
+  "expiresAt": "2027-12-09T12:31:38.308558+00:00"
 }
